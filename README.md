@@ -1,6 +1,6 @@
 # 👩‍💻 Yara Moraes
 
-🚀 Estudante de Análise e Desenvolvimento de Sistemas da FICR, apaixonada por tecnologia|
+🚀 Estudante de Análise e Desenvolvimento de Sistemas da FICR e aluna de residência pelo Porto Digital, apaixonada por tecnologia|
 🇧🇷 Brasil
 
 <p align="left">
